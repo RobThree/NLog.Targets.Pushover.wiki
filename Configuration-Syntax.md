@@ -1,4 +1,4 @@
-Sends log messages by email using Pushover service.
+###Example
 
 ```xml
 <targets>
