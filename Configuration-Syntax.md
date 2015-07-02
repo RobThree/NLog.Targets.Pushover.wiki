@@ -1,6 +1,5 @@
 Sends log messages by email using Pushover service.
 
-##Configuration Syntax
 ```xml
 <targets>
   target name="pushover" xsi:type="Pushover" layout="${logger}::${message}"
