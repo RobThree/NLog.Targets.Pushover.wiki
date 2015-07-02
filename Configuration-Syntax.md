@@ -63,6 +63,7 @@
 
 ##Remarks
 You can also specify priority rules using the `priority-rule` element inside a `target`
+* _condition_ - Condition expression
 
 * _deviceName_ - Device name (optional)
 
